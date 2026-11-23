@@ -1,15 +1,15 @@
 # SECP1513-02: Assignment 1 — AI Video on Visit to NALI 2026
 
 ## 📌 Assignment Overview
-* **Course:** Technology and Information System (`SECP1513-02`) — Semester 1, Session 2026/2027[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)
-* **Assignment:** Assignment 1 — Artificial Intelligence (AI) Video on Visit to NALI 2026[span_7](start_span)[span_7](end_span)
-* **Event:** New Academia Learning Innovation (NALI 2026) — *Human-AI Synergy in Pedagogy* (28–29 October 2026, Dewan Sultan Iskandar, UTM Johor Bahru)[span_8](start_span)[span_8](end_span)
-* **Group:** Group 4 — **Milo Gang**[span_9](start_span)[span_9](end_span)
+* **Course:** Technology and Information System (`SECP1513-02`) — Semester 1, Session 2026/2027.
+* **Assignment:** Assignment 1 — Artificial Intelligence (AI) Video on Visit to NALI 2026.
+* **Event:** New Academia Learning Innovation (NALI 2026) — *Human-AI Synergy in Pedagogy* (28–29 October 2026, Dewan Sultan Iskandar, UTM Johor Bahru).
+* **Group:** Group 4 — **Milo Gang**.
 
 ---
 
 ## 🎥 Video Submission & Links
-* **Video Link (YouTube / Google Drive):** `[Paste your YouTube / Google Drive video link here]`[span_10](start_span)[span_10](end_span)
+* **Video Link (YouTube / Google Drive):** `[Paste your YouTube / Google Drive video link here]`
 * **Submission Link PDF:** [NALI 2026 Video Link — Group 4 Milo Gang (PDF)](./NALI_2026_Video_Link_Group_4_Milo.pdf)[span_11](start_span)[span_11](end_span)
 
 > *Note: Please ensure the shared video link is publicly accessible or viewable without permission requests, and that subtitles/scripts are included as required[span_12](start_span)[span_12](end_span).*
