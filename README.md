@@ -9,7 +9,7 @@
 ---
 
 ## 🎥 Video Submission & Links
-* **Video Link (YouTube / Google Drive):** [Video Link]([./](https://youtu.be/F4ewAx5McMo))
+[Watch the video on YouTube](https://youtu.be/F4ewAx5McMo)
 * **Submission Link PDF:** [NALI 2026 Video Link — Group 4 Milo Gang (PDF)](./(https://github.com/iqbalvy/SECP1513-Assignment-1-NALI-2026/blob/0f759d61483dd7b6b942a287109010f2a074e82f/NALI%202026%20video%20group%204%20%202.pdf))
 
 > *Note: Please ensure the shared video link is publicly accessible or viewable without permission requests, and that subtitles/scripts are included as required.*
